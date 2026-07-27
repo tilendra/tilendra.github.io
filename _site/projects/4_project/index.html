@@ -261,7 +261,7 @@
     
       <source class="responsive-img-srcset" srcset="/assets/img/publication_preview/designer-480.webp 480w,/assets/img/publication_preview/designer-800.webp 800w,/assets/img/publication_preview/designer-1400.webp 1400w," sizes="95vw" type="image/webp"></source>
     
-    <img src="/assets/img/publication_preview/designer.png" class="img-fluid rounded z-depth-1" width="400" height="400" title="circuit image" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+    <img src="/assets/img/publication_preview/designer.png" class="img-fluid rounded z-depth-1" width="400" height="400" title="circuit image" loading="eager" onerror="this.onerror=null; this.parentNode.querySelectorAll('source.responsive-img-srcset').forEach(function (s) { s.remove(); });">
   </picture>
 
   
@@ -299,7 +299,7 @@
 
       
       
-        Last updated: June 20, 2026.
+        Last updated: July 26, 2026.
       
     </div>
   </footer>
@@ -385,6 +385,17 @@
     
 
     
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-H34ETFG1X0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      window.dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-H34ETFG1X0');
+  </script>
+
 
 
 
@@ -557,9 +568,9 @@
               window.open("https://www.technewsworld.com/story/a-glimpse-into-the-future-of-ai-electric-cars-179300.html", "_blank");
             
           },
-        },{id: "post-cvpr-survival-guide-discovering-research-that-s-interesting-to-you-by-harpreet-sahota-voxel51-medium",
+        },{id: "post-medium",
           
-            title: 'CVPR Survival Guide: Discovering Research That’s Interesting to YOU! | by Harpreet Sahota... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+            title: 'Medium <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
           
           description: "CVPR Survival Guide: Discovering Research That’s Interesting to YOU! A Cool Way to Discover Topics and Trends at the Biggest CV Conference of the Year The 2024 Conference on Computer Vision and …",
           section: "Posts",
