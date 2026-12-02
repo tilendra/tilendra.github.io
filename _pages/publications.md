@@ -20,6 +20,9 @@ nav_order: 2
   <a href="#conferences" class="pub-pill pill-c">
     <span class="pill-letter">C</span><span class="pill-label">Abstracts &amp; Conferences</span>
   </a>
+  <a href="#patents" class="pub-pill pill-d">
+    <span class="pill-letter">D</span><span class="pill-label">Patents &amp; Active Technologies</span>
+  </a>
 </div>
 
 <div class="publications">
@@ -54,10 +57,22 @@ nav_order: 2
     <div class="pub-cat-badge badge-c">C</div>
     <div class="pub-section-meta">
       <h2 class="pub-section-title">Abstracts &amp; Conference Publications</h2>
-      <p class="pub-section-desc">Conference proceedings, symposium abstracts, and patents.</p>
+      <p class="pub-section-desc">Conference proceedings and symposium abstracts.</p>
     </div>
   </div>
   {% bibliography --query @*[category=conference] %}
+</section>
+
+<!-- ── D. PATENTS & ACTIVE TECHNOLOGIES ────────────────────────────────── -->
+<section class="pub-section" id="patents">
+  <div class="pub-section-header">
+    <div class="pub-cat-badge badge-d">D</div>
+    <div class="pub-section-meta">
+      <h2 class="pub-section-title">Patents &amp; Active Technologies</h2>
+      <p class="pub-section-desc">Granted and filed patents, and licensable university technologies.</p>
+    </div>
+  </div>
+  {% bibliography --query @*[category=patent] %}
 </section>
 
 </div>

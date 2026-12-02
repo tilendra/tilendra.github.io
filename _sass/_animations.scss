@@ -170,7 +170,7 @@ article h2 {
   gap: 0.65rem;
   margin: 1.6rem 0 2rem;
 
-  @for $i from 1 through 3 {
+  @for $i from 1 through 4 {
     .pub-pill:nth-child(#{$i}) {
       animation: pillSlideDown 0.45s ease #{$i * 0.1}s both;
     }
@@ -234,6 +234,13 @@ article h2 {
   .pill-letter { background-color: #27ae60; }
 }
 
+.pill-d {
+  background-color: color-mix(in srgb, #8e44ad 12%, var(--global-bg-color));
+  border-color: color-mix(in srgb, #8e44ad 35%, transparent);
+  &:hover { border-color: #8e44ad; }
+  .pill-letter { background-color: #8e44ad; }
+}
+
 // ── Publication section headers ─────────────────────────────────────────────
 
 .pub-section {
@@ -274,6 +281,7 @@ article h2 {
   &.badge-a { background: linear-gradient(135deg, #e74c3c, #c0392b); }
   &.badge-b { background: linear-gradient(135deg, #2980b9, #1a5276); }
   &.badge-c { background: linear-gradient(135deg, #27ae60, #1e8449); }
+  &.badge-d { background: linear-gradient(135deg, #8e44ad, #6c3483); }
 }
 
 .pub-section-meta {

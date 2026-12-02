@@ -8,6 +8,15 @@ category: work
 giscus_comments: false
 ---
 
+<p align="center">
+  <strong>
+    <a href="https://tilendra.github.io/cardiorespiratory-virtual-lab/">
+      Explore the CardioPhysio Virtual Lab – My Interactive Dashboard →
+    </a>
+  </strong>
+</p>
+
+
 <center>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -46,3 +55,13 @@ I am highly interested in analyzing physiological waveforms with signal processi
 </div>
 
 
+<center>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="/assets/img/publication_preview/vicg.png" title="ViCG image" width="600" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+</center>
+<div class="caption">
+    Vibrocarotidography (ViCG). (Ref doi: 10.1109/TIM.2021.3115203)
+</div>

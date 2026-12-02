@@ -12,8 +12,8 @@ profile:
     <p align="center">&nbsp;&nbsp;<small><small>Dr. Tilendra Choudhary, Ph.D.</small></small> </p>
     <p>&nbsp;&nbsp;&nbsp;<small><small>Located at Durham, NC, USA</small></small></p>
     <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <p><img src="/assets/img/myQR.png" alt="Scan me!" width="90" height="90" align="center"></p></p>
-    <p><small><small>📊 <b>Scholar Stats</b> | h-index: <b><span class="stat-counter" data-target="15">15</span></b> | i10-index: <b><span class="stat-counter" data-target="15">15</span></b> &nbsp;|&nbsp; Citations: <b><span class="stat-counter" data-target="536">536</span></b></small></small></p>
-    <p><small><small><i>🔄 Last updated: Sep 2026</i></small></small></p>
+    <p><small><small>📊 <b>Scholar Stats</b> | h-index: <b><span class="stat-counter" data-target="15">15</span></b> | i10-index: <b><span class="stat-counter" data-target="17">17</span></b> &nbsp;|&nbsp; Citations: <b><span class="stat-counter" data-target="576">576</span></b></small></small></p>
+    <p><small><small><i>🔄 Last updated: Nov 2026</i></small></small></p>
 
     
     
@@ -26,7 +26,7 @@ social: true # includes social icons at the bottom of the page
 Hello and Welcome! :smiley::wave: 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'm Tilendra Choudhary, a post-doctoral data scientist and researcher at [<b>Duke University, USA</b>](https://duke.edu/) <i class="fa-solid fa-building-columns"></i>. I'm currently working at the [<b>Kamaleswaran Lab</b>](https://www.kamaleswaran.com/home) led by [<b>Dr. Rishikesan Kamaleswaran</b>](https://surgery.duke.edu/profile/rishi-kamaleswaran) with a focus on <b>data science</b>, <b>signal processing</b>, and <b>machine learning</b>. Before joining Duke, I have worked closely with <b>Emory + GeorgiaTech Univ.</b> (as post-doc) and <b>Brigosha Technologies R&D</b> (as Research Engineer). As an AI enthusiast, I'm endlessly fascinated by new technologies and innovations in the fields of electronics and computer science. My current research interests are centered around physiological signal processing, health informatics, and applying AI and ML to healthcare and beyond. Outside of my technical work, I have a deep appreciation for spiritual scriptures, which offer a unique perspective on life and knowledge :open_book:.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'm Tilendra Choudhary, a post-doctoral data scientist, researcher and inventor at [<b>Duke University, USA</b>](https://duke.edu/) <i class="fa-solid fa-building-columns"></i>. I'm currently working at the [<b>Kamaleswaran Lab</b>](https://www.kamaleswaran.com/home) led by [<b>Dr. Rishikesan Kamaleswaran</b>](https://surgery.duke.edu/profile/rishi-kamaleswaran) with a focus on <b>data science</b>, <b>signal processing</b>, and <b>machine learning</b>. Before joining Duke, I have worked closely with <b>Emory + GeorgiaTech Univ.</b> (as post-doc) and <b>Brigosha Technologies R&D</b> (as Research Engineer). As an AI enthusiast, I'm endlessly fascinated by new technologies and innovations in the fields of electronics and computer science. My current research interests are centered around physiological signal processing, health informatics, and applying AI and ML to healthcare and beyond. Outside of my technical work, I have a deep appreciation for spiritual scriptures, which offer a unique perspective on life and knowledge :open_book:.
 
 <b>You can find me at these venues:</b> <big><big> &nbsp;&nbsp; [<i class="fa-brands fa-google-scholar"></i>](https://scholar.google.com/citations?user=7YiBBC8AAAAJ&hl=en&inst=10163712085368340378) &nbsp;&nbsp; [<i class="fa-brands fa-researchgate"></i>](https://www.researchgate.net/profile/Tilendra-Choudhary-2) &nbsp;&nbsp; [<i class="fa-brands fa-linkedin"></i>](https://www.linkedin.com/in/tilendra-choudhary-3111b16a/) &nbsp;&nbsp; [<i class="fa-brands fa-square-github"></i>](https://github.com/tilendra)
  </big></big> 
@@ -50,6 +50,7 @@ Chhattisgarh Swami Vivekanand Technical University (State Govt.), Bhilai, Chhatt
 
 ## Achievements <i class="fa-solid fa-award fa-bounce" style="color: #062398;"></i>
 
+- Patents and Active Technologies. Details can be found in the <b>"[Publications](/publications/)"</b> page.  
 - Review Editor, Biomedical Signal Processing, Frontiers in Signal Processing
 - Topic Editor, Smart Biomedical Signal Analysis with Machine Intelligence, Frontiers in Signal Processing
 - Worked in collaboration with various personals of Evren Technologies Inc., Emory Univ., GeorgiaTech, University of Pittsburgh, MIT, Altanta VA medical center, Duke Univ.
