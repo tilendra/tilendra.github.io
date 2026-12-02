@@ -5,48 +5,97 @@
 // ── Keyframes ──────────────────────────────────────────────────────────────
 
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(24px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes slideInLeft {
-  from { opacity: 0; transform: translateX(-20px); }
-  to   { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 @keyframes slideInRight {
-  from { opacity: 0; transform: translateX(20px); }
-  to   { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 @keyframes scaleIn {
-  from { opacity: 0; transform: scale(0.88); }
-  to   { opacity: 1; transform: scale(1); }
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 @keyframes blinkCursor {
-  50% { opacity: 0; }
+  50% {
+    opacity: 0;
+  }
 }
 
 @keyframes badgePop {
-  0%   { transform: scale(0.5) rotate(-10deg); opacity: 0; }
-  70%  { transform: scale(1.12) rotate(3deg);  opacity: 1; }
-  100% { transform: scale(1)    rotate(0deg);  opacity: 1; }
+  0% {
+    transform: scale(0.5) rotate(-10deg);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.12) rotate(3deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
 }
 
 @keyframes shimmer {
-  0%   { background-position: -200% center; }
-  100% { background-position:  200% center; }
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
 }
 
 @keyframes pillSlideDown {
-  from { opacity: 0; transform: translateY(-12px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 // ── Page header entrance ────────────────────────────────────────────────────
@@ -63,7 +112,9 @@
 
 .profile img {
   animation: fadeIn 0.9s ease 0.1s both;
-  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
 
   &:hover {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
@@ -80,7 +131,9 @@
 .scroll-reveal {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s ease;
 
   &.revealed {
     opacity: 1;
@@ -94,7 +147,7 @@ article h2 {
   position: relative;
 
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     left: 0;
     bottom: -3px;
@@ -126,7 +179,7 @@ article h2 {
   position: relative;
 
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     left: 0;
     bottom: 0;
@@ -153,7 +206,10 @@ article h2 {
 .publications ol.bibliography li {
   border-radius: 8px;
   padding: 0.85rem 0.65rem;
-  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    background-color 0.22s ease;
 
   &:hover {
     transform: translateY(-3px);
@@ -187,7 +243,10 @@ article h2 {
   font-weight: 600;
   text-decoration: none !important;
   border: 2px solid transparent;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
 
   &:hover {
     transform: translateY(-2px);
@@ -216,29 +275,45 @@ article h2 {
 .pill-a {
   background-color: color-mix(in srgb, #e74c3c 12%, var(--global-bg-color));
   border-color: color-mix(in srgb, #e74c3c 35%, transparent);
-  &:hover { border-color: #e74c3c; }
-  .pill-letter { background-color: #e74c3c; }
+  &:hover {
+    border-color: #e74c3c;
+  }
+  .pill-letter {
+    background-color: #e74c3c;
+  }
 }
 
 .pill-b {
   background-color: color-mix(in srgb, #2980b9 12%, var(--global-bg-color));
   border-color: color-mix(in srgb, #2980b9 35%, transparent);
-  &:hover { border-color: #2980b9; }
-  .pill-letter { background-color: #2980b9; }
+  &:hover {
+    border-color: #2980b9;
+  }
+  .pill-letter {
+    background-color: #2980b9;
+  }
 }
 
 .pill-c {
   background-color: color-mix(in srgb, #27ae60 12%, var(--global-bg-color));
   border-color: color-mix(in srgb, #27ae60 35%, transparent);
-  &:hover { border-color: #27ae60; }
-  .pill-letter { background-color: #27ae60; }
+  &:hover {
+    border-color: #27ae60;
+  }
+  .pill-letter {
+    background-color: #27ae60;
+  }
 }
 
 .pill-d {
   background-color: color-mix(in srgb, #8e44ad 12%, var(--global-bg-color));
   border-color: color-mix(in srgb, #8e44ad 35%, transparent);
-  &:hover { border-color: #8e44ad; }
-  .pill-letter { background-color: #8e44ad; }
+  &:hover {
+    border-color: #8e44ad;
+  }
+  .pill-letter {
+    background-color: #8e44ad;
+  }
 }
 
 // ── Publication section headers ─────────────────────────────────────────────
@@ -278,10 +353,18 @@ article h2 {
   flex-shrink: 0;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 
-  &.badge-a { background: linear-gradient(135deg, #e74c3c, #c0392b); }
-  &.badge-b { background: linear-gradient(135deg, #2980b9, #1a5276); }
-  &.badge-c { background: linear-gradient(135deg, #27ae60, #1e8449); }
-  &.badge-d { background: linear-gradient(135deg, #8e44ad, #6c3483); }
+  &.badge-a {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+  }
+  &.badge-b {
+    background: linear-gradient(135deg, #2980b9, #1a5276);
+  }
+  &.badge-c {
+    background: linear-gradient(135deg, #27ae60, #1e8449);
+  }
+  &.badge-d {
+    background: linear-gradient(135deg, #8e44ad, #6c3483);
+  }
 }
 
 .pub-section-meta {
@@ -328,14 +411,16 @@ article h2 {
   animation: fadeInUp 0.5s ease both;
 
   @for $i from 1 through 8 {
-    &:nth-child(#{$i}) { animation-delay: #{$i * 0.08}s; }
+    &:nth-child(#{$i}) {
+      animation-delay: #{$i * 0.08}s;
+    }
   }
 }
 
 // ── Typewriter cursor ───────────────────────────────────────────────────────
 
 .typewriter-cursor::after {
-  content: '|';
+  content: "|";
   animation: blinkCursor 0.75s step-start infinite;
   margin-left: 1px;
 }
@@ -343,12 +428,7 @@ article h2 {
 // ── Card shimmer loading placeholder (optional) ─────────────────────────────
 
 .shimmer-bg {
-  background: linear-gradient(
-    90deg,
-    var(--global-card-bg-color) 25%,
-    var(--global-divider-color) 50%,
-    var(--global-card-bg-color) 75%
-  );
+  background: linear-gradient(90deg, var(--global-card-bg-color) 25%, var(--global-divider-color) 50%, var(--global-card-bg-color) 75%);
   background-size: 200% auto;
   animation: shimmer 1.5s linear infinite;
 }

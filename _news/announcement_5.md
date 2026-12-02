@@ -6,5 +6,3 @@ related_posts: false
 ---
 
 Media coverage by [**<u><span style="color:blue">Physician's Weekly</span></u>**](https://www.physiciansweekly.com/phenotypic-analysis-of-acute-respiratory-failure-among-patients-in-icu-with-sepsis/) --- "Sepsis-Induced ARF Phenotypes Show Special Organ Injury Characteristics & Clinical Outcomes Differences"
-
-

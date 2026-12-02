@@ -16,18 +16,21 @@ function setupScrollReveal() {
   var items = document.querySelectorAll(".publications ol.bibliography li");
   if (!items.length || !("IntersectionObserver" in window)) return;
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("revealed");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.07, rootMargin: "0px 0px -24px 0px" });
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("revealed");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.07, rootMargin: "0px 0px -24px 0px" }
+  );
 
   items.forEach(function (el, i) {
     el.classList.add("scroll-reveal");
-    el.style.transitionDelay = Math.min(i % 6 * 0.06, 0.35) + "s";
+    el.style.transitionDelay = Math.min((i % 6) * 0.06, 0.35) + "s";
     observer.observe(el);
   });
 }
@@ -38,16 +41,21 @@ function setupH2AnimatedUnderline() {
   var headings = document.querySelectorAll("article h2");
   if (!headings.length || !("IntersectionObserver" in window)) return;
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("h2-revealed");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.4 });
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("h2-revealed");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.4 }
+  );
 
-  headings.forEach(function (h) { observer.observe(h); });
+  headings.forEach(function (h) {
+    observer.observe(h);
+  });
 }
 
 // ── Counter animation for .stat-counter[data-target] ──────────────────────
@@ -56,16 +64,21 @@ function setupStatCounters() {
   var els = document.querySelectorAll(".stat-counter[data-target]");
   if (!els.length || !("IntersectionObserver" in window)) return;
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        animateCounter(entry.target);
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.9 });
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.9 }
+  );
 
-  els.forEach(function (el) { observer.observe(el); });
+  els.forEach(function (el) {
+    observer.observe(el);
+  });
 }
 
 function animateCounter(el) {
@@ -87,16 +100,21 @@ function setupPubSectionHeaders() {
   var headers = document.querySelectorAll(".pub-section-header");
   if (!headers.length || !("IntersectionObserver" in window)) return;
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("header-animated");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.3 });
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("header-animated");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.3 }
+  );
 
-  headers.forEach(function (h) { observer.observe(h); });
+  headers.forEach(function (h) {
+    observer.observe(h);
+  });
 }
 
 // ── Typewriter effect for .post-title on non-home pages ───────────────────

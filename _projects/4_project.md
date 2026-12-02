@@ -1,6 +1,6 @@
 ---
 layout: page
-title:  Development of Electronic Sensor Systems for Medical Devices
+title: Development of Electronic Sensor Systems for Medical Devices
 description: <b>Development of Electronic Devices for Sensing and Acquiring Event Information with Respect to Time</b>
 img: /assets/img/publication_preview/gif1.gif
 importance: 0
@@ -20,10 +20,5 @@ giscus_comments: false
 </div>
 
 ## Description
+
 Being an electronics engineer, I have developed great interest and experience in developing electrnic hardware circuitries to design medical devices, e.g., patient data acquisition module for continuous health monitoring. Designing the conditioning part of wearables is also of my interest in sensor networks side.
-
-
-
-      
-
-

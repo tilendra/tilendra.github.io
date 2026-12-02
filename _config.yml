@@ -11,7 +11,7 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
   Powered by Jekyll.
-keywords:  # add your own keywords or leave empty
+keywords: # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: tilendra_small.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -79,7 +79,7 @@ flickr_id: # your flickr id
 github_username: tilendra # your GitHub user name
 gitlab_username: # your GitLab user name
 ieee_id: 37085862907 # your ieeexplore.ieee.org/author/id
-inspirehep_id:  # Inspire HEP author ID
+inspirehep_id: # Inspire HEP author ID
 instagram_id: # your instagram id
 kaggle_id: # your kaggle id
 keybase_username: # your keybase user name
@@ -167,8 +167,6 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 
-
-
 external_sources:
   #- name: medium.com
   #  rss_url: https://medium.com/@al-folio/feed
@@ -176,28 +174,26 @@ external_sources:
     posts:
       - url: https://medium.com/voxel51/cvpr-survival-guide-discovering-research-thats-interesting-to-you-d40b272d4ac1
         published_date: 2024-07-19
-  
+
   - name: IEEE Pulse Post
     posts:
       - url: https://www.embs.org/pulse/articles/in-your-ear-a-multimodal-hearables-device-for-the-assessment-of-the-state-of-body-and-mind/
         published_date: 2024-03-19
-   
-  
+
   - name: Google Blog
     posts:
       - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
         published_date: 2024-05-14
-        
+
   - name: Apple Blog
     posts:
       - url: https://machinelearning.apple.com/research/large-scale-training
         published_date: 2024-01-01
-        
+
   - name: TechNewsWorld Blog
     posts:
       - url: https://www.technewsworld.com/story/a-glimpse-into-the-future-of-ai-electric-cars-179300.html
         published_date: 2024-07-29
-
 
   - name: GrowKudos Post
     posts:
